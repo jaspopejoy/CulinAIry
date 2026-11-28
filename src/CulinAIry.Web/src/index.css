@@ -1,0 +1,33 @@
+
+@import "tailwindcss";
+
+/* CulinAIry brand theme */
+@theme {
+  /* Core brand colors */
+  --color-charcoal: #20201F;
+  --color-copper: #B96B32;
+  --color-ember: #E99A32;
+  --color-burgundy: #711F26;
+
+  /* Typography */
+  --font-sans: "Manrope", sans-serif;
+  --font-serif: "Lora", serif;
+}
+
+/* Global application defaults */
+:root {
+  font-family: "Manrope", sans-serif;
+  color: #F4F1EB;
+  background-color: #20201F;
+
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+body {
+  margin: 0;
+  min-width: 320px;
+  min-height: 100vh;
+}

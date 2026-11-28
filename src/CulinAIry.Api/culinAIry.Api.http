@@ -1,0 +1,6 @@
+@culinAIry.Api_HostAddress = http://localhost:5047
+
+GET {{culinAIry.Api_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
