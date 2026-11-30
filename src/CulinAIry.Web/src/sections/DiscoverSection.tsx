@@ -20,7 +20,8 @@ function DiscoverSection() {
         </div>
 
         <div className="grid gap-8 md:grid-cols-3">
-          <article className="rounded-xl border border-white/10 bg-charcoal p-8">
+          <article className="rounded-xl border border-white/10 bg-charcoal p-8 shadow-lg transition-all duration-300 hover:-translate-y-1 hover:shadow-xl">
+            {" "}
             <h3 className="mb-4 font-serif text-2xl text-ember">Create</h3>
             <p className="leading-relaxed text-[#C8C4BC]">
               explore recipes, experiment with ingredients, and bring new
@@ -28,7 +29,8 @@ function DiscoverSection() {
             </p>
           </article>
 
-          <article className="rounded-xl border border-white/10 bg-charcoal p-8">
+          <article className="rounded-xl border border-white/10 bg-charcoal p-8 shadow-lg transition-all duration-300 hover:-translate-y-1 hover:shadow-xl">
+            {" "}
             <h3 className="mb-4 font-serif text-2xl text-ember">Organize</h3>
             <p className="leading-relaxed text-[#C8C4BC]">
               Keep track of your pantry, manage your personal cookbook, and make
@@ -36,7 +38,8 @@ function DiscoverSection() {
             </p>
           </article>
 
-          <article className="rounded-xl border border-white/10 bg-charcoal p-8">
+          <article className="rounded-xl border border-white/10 bg-charcoal p-8 shadow-lg transition-all duration-300 hover:-translate-y-1 hover:shadow-xl">
+            {" "}
             <h3 className="mb-4 font-serif text-2xl text-ember">Plan</h3>
             <p className="leading-relaxed text-[#C8C4BC]">
               Coordinate meals, dietary preferences, and nutritional goals with

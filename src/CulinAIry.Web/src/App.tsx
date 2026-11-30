@@ -1,11 +1,14 @@
 import SiteHeader from "./components/SiteHeader";
+import DiscoverSection from "./sections/DiscoverSection";
+import HowItWorksSection from "./sections/HowItWorksSection";
 
 function App() {
   return (
     <div className="min-h-screen bg-charcoal text-[#F4F1EB]">
       <SiteHeader />
 
-      <main className="flex min-h-[calc(100vh-81px)] flex-col items-center justify-center px-6">
+      <main className="relative flex min-h-[calc(100vh-81px)] flex-col items-center justify-center bg-linear-to-b from-charcoal via-charcoal to-[#292825] px-6">
+        {" "}
         <div className="max-w-2xl text-center">
           <p className="mb-6 font-sans text-sm uppercase tracking-[0.35em] text-copper">
             Intelligence Meets Culinary Creativity
@@ -41,6 +44,9 @@ function App() {
           </p>
         </div>
       </main>
+
+      <DiscoverSection />
+      <HowItWorksSection />
     </div>
   );
 }
